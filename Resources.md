@@ -12,13 +12,7 @@ Simply too many to list. Vet your sources. Is is reputable? Do they have a histo
 * UXTools.co
 * O’Reilly Design
 * Anything related to Jared Spool
- Pages 4
 
-Find a Page…
-Home
-Courses
-Overview
-Table of Contents
-Clone this wiki locally
+
 
 https://github.com/pcmanikoth/ux-field-guide.wiki.git
